@@ -1,10 +1,13 @@
+import './index.css'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import './index.css'
+import { ModalProvider } from './components/Library/context/ModalContext.jsx'
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <ModalProvider>
+      <App />
+    </ModalProvider>
   </StrictMode>,
 )

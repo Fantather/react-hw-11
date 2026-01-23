@@ -1,11 +1,11 @@
 import './App.css'
+import "bootstrap/dist/css/bootstrap.min.css"
+import SearchPage from './components/Library/components/SearchPage'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-    
+      <SearchPage />
     </>
   )
 }
